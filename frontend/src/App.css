@@ -216,3 +216,51 @@ button {
         padding: 25px 4%;
     }
 }
+
+
+.ai-planner {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e5e1ff;
+    margin-bottom: 35px;
+    max-width: 700px;
+}
+
+.ai-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #5145cd;
+    margin-bottom: 12px;
+}
+
+.ai-planner p {
+    color: #777;
+    margin-bottom: 18px;
+}
+
+.ai-planner textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+.ai-planner button {
+    background: #5145cd;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ai-planner button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
