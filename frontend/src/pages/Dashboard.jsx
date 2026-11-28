@@ -10,6 +10,7 @@ import {
 
 import TaskForm from "../components/TaskForm";
 import TaskCard from "../components/TaskCard";
+import AIPlanner from "../components/AIPlanner";
 
 function Dashboard() {
 
@@ -111,6 +112,13 @@ function Dashboard() {
         }
     };
 
+    const handleTasksGenerated = (newTasks) => {
+        setTasks((prevTasks) => [
+            ...prevTasks,
+            ...newTasks
+        ]);
+    };
+
     const completedCount = tasks.filter(
         (task) => task.completed
     ).length;
@@ -146,6 +154,7 @@ function Dashboard() {
 
             {/* Add Task Form */}
             <TaskForm onAddTask={handleAddTask} />
+            <AIPlanner onTasksGenerated={handleTasksGenerated} />
 
             {/* Task List */}
             <h2 className="section-title">Your Tasks</h2>
